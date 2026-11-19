@@ -75,6 +75,10 @@ credentials and warns about instructions hidden in fetched content, an approval 
 documentation. The free core here is complete and usable on its own; the paid kit is optional.
 Paid kit (29 USD, sold by Gumroad): <https://loupeetlettres.gumroad.com/l/evxhuu>
 
+## Catalogue
+
+All Loupe & Lettres kits in one indexed page (FR/EN, each with its Gumroad link): https://loupe-lettres-catalogue.atelier-4efd18.workers.dev/ - this guard's page: https://loupe-lettres-catalogue.atelier-4efd18.workers.dev/produits/evxhuu/ (AI-assisted shop, no named person).
+
 ## Feedback
 
 Found a command that should have been refused, or a harmless one that was refused? Open an issue with the exact command
