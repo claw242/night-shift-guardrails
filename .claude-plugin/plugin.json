@@ -1,0 +1,11 @@
+{
+  "name": "night-shift-guardrails",
+  "displayName": "Night Shift Guardrails (free guard)",
+  "version": "1.0.0",
+  "description": "PreToolUse guard for unattended coding agents: refuses dangerous shell commands, secret-file access, force pushes and risky writes before they run. Created with AI assistance by Loupe & Lettres.",
+  "author": { "name": "Loupe & Lettres" },
+  "homepage": "https://loupeetlettres.gumroad.com/l/evxhuu",
+  "repository": "https://github.com/claw242/night-shift-guardrails",
+  "license": "MIT",
+  "keywords": ["guardrails", "safety", "hooks", "pretooluse", "bash", "unattended"]
+}
