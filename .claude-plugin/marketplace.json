@@ -1,0 +1,15 @@
+{
+  "name": "loupe-et-lettres-guardrails",
+  "owner": { "name": "Loupe & Lettres" },
+  "metadata": { "description": "Free Claude Code safety hook by Loupe & Lettres. Created with AI assistance." },
+  "plugins": [
+    {
+      "name": "night-shift-guardrails",
+      "source": "./",
+      "description": "PreToolUse guard for unattended coding agents: refuses dangerous shell commands, secret-file access and force pushes. Created with AI assistance by Loupe & Lettres.",
+      "homepage": "https://loupeetlettres.gumroad.com/l/evxhuu",
+      "category": "security",
+      "keywords": ["guardrails", "safety", "hooks", "bash"]
+    }
+  ]
+}
