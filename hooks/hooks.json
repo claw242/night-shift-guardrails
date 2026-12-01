@@ -1,0 +1,13 @@
+{
+  "description": "Night Shift Guardrails: refuse dangerous Bash, Write, Edit and Read calls before they run.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Write|Edit|MultiEdit|NotebookEdit|Read",
+        "hooks": [
+          { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/kit/guard_bash.py\" || exit 2", "timeout": 10 }
+        ]
+      }
+    ]
+  }
+}
